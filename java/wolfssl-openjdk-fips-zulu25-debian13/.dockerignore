@@ -1,0 +1,10 @@
+# Exclude host-only files and test images from the Docker build context.
+# Note: patterns are rooted so local JNI checkouts under wolfcrypt-jni-local/
+# and wolfssl-jni-local/ keep their own .git metadata for BUILD_INFO.
+.git
+.gitignore
+.DS_Store
+*.md
+build.sh
+java.security.original
+test-images
